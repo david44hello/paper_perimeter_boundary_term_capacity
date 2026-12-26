@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this preprint, please use the metadata below."
+title: "Perimeter Gives the Exact Boundary Term of Heat Trace and Riesz Means Precisely When Interior Cracks Have Negligible Capacity"
+type: article
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+version: "v1"
+date-released: 2026-12-26
+doi: "10.5281/zenodo.25661664"
+repository-code: "https://github.com/david44hello/paper_perimeter_boundary_term_capacity"
