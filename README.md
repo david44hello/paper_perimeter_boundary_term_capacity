@@ -1,3 +1,5 @@
+Folded into A Positive Fraction of Every Drum's Modes Obeys Pólya's (1954) Conjecture, and So Do All Riesz Means from Order 19/20, https://doi.org/10.5281/zenodo.25660977
+
 # Perimeter Gives the Exact Boundary Term of Heat Trace and Riesz Means Precisely When Interior Cracks Have Negligible Capacity
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
